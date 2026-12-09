@@ -1,6 +1,15 @@
-# X (Twitter) Dim Mode: Safari Extension
-
-A Safari Web Extension that restores the classic **dim mode** (dark-blue theme) to X / Twitter.
+<div align="center">
+  <img src="extension/images/icon-128.png" alt="X (Twitter) Dim Mode logo" width="96" />
+  <h1>X (Twitter) Dim Mode: Safari Extension</h1>
+  <p>A Safari Web Extension that restores the classic <strong>dim mode</strong> (dark-blue theme) to X / Twitter.</p>
+  <p>
+    <a href="#features">Features</a> &middot;
+    <a href="#screenshots">Screenshots</a> &middot;
+    <a href="#installation">Installation</a> &middot;
+    <a href="#how-it-works">How It Works</a> &middot;
+    <a href="#license">License</a>
+  </p>
+</div>
 
 Twitter's original dim mode used a soothing dark-blue palette (`#15202B`) instead of pure black. After Twitter rebranded to X the setting was removed, leaving only the harsher "Lights out" black theme. This extension brings the dim look back.
 
