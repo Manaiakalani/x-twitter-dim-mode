@@ -1,7 +1,14 @@
 <div align="center">
   <img src="extension/images/icon-128.png" alt="X (Twitter) Dim Mode logo" width="96" />
   <h1>X (Twitter) Dim Mode: Safari Extension</h1>
+  <p><strong>Bring back the classic dark-blue dim mode to X (Twitter) in Safari.</strong></p>
   <p>A Safari Web Extension that restores the classic <strong>dim mode</strong> (dark-blue theme) to X / Twitter.</p>
+  <p>
+    <a href="https://github.com/Manaiakalani/x-twitter-dim-mode/actions/workflows/ci.yml"><img src="https://github.com/Manaiakalani/x-twitter-dim-mode/actions/workflows/ci.yml/badge.svg" alt="CI workflow" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT" /></a>
+    <img src="https://img.shields.io/badge/platform-Safari%20%7C%20macOS-lightgrey" alt="Platform: Safari on macOS" />
+    <img src="https://img.shields.io/badge/manifest-v3-blue" alt="WebExtension Manifest V3" />
+  </p>
   <p>
     <a href="#features">Features</a> &middot;
     <a href="#screenshots">Screenshots</a> &middot;
@@ -11,7 +18,9 @@
   </p>
 </div>
 
-Twitter's original dim mode used a soothing dark-blue palette (`#15202B`) instead of pure black. After Twitter rebranded to X the setting was removed, leaving only the harsher "Lights out" black theme. This extension brings the dim look back.
+Twitter's original dim mode used a soothing dark-blue palette (`#15202B`) instead of pure black. After Twitter rebranded to X the setting was removed, leaving only the harsher "Lights out" black theme. This extension brings the dim look back to x.com, twitter.com, and pro.x.com.
+
+**Tech stack:** Safari Web Extension (Manifest V3) · vanilla JavaScript · CSS custom properties and injected stylesheets · no build step, no dependencies, no remote calls. Requires macOS 13+ and Xcode 14+ to build from source.
 
 ---
 
@@ -106,7 +115,7 @@ extension/
 
 ## Contributing
 
-Contributions are welcome! Please open an issue or pull request.
+Contributions are welcome! Please open an issue or pull request. CI (`.github/workflows/ci.yml`) checks that `extension/manifest.json` is valid Manifest V3 with all referenced files present and runs `node --check` on every JavaScript file under `extension/`. Please run the same checks locally before opening a PR, and keep the extension free of analytics, tracking, and remote requests.
 
 ## License
 
