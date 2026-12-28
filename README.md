@@ -29,7 +29,7 @@ Twitter's original dim mode used a soothing dark-blue palette (`#15202B`) instea
 - **Dim button in Display settings**: adds a "Dim" option back into X's Settings → Display → Background picker so you can switch themes natively.
 - **One-click toggle**: enable or disable dim mode from the toolbar popup.
 - **Instant application**: changes take effect immediately via `storage.onChanged`.
-- **Layers on Lights Out**: works *with* X's dark-mode theming instead of fighting it. Overrides X's own CSS variables and utility classes for a seamless result.
+- **Layers on Lights Out**: works *with* X's dark-mode theming instead of fighting it. Overrides X's own CSS variables and utility classes for a consistent result.
 - **Background scanner**: a MutationObserver catches dynamically-added black elements and patches them with dim colours.
 - **Flash prevention**: a preload stylesheet sets the dim background at `document_start` so there's no flash of black.
 - **Classic palette**: faithfully reproduces the original dim-mode colours:
